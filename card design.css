@@ -1,0 +1,141 @@
+!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Brochure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="brochure">
+        <h1>EXPLORE THE WORLD</h1>
+        <p class="subtitle">Discover • Travel • Experience</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500">
+                <h2>Beautiful Nature</h2>
+                <p>Experience the beauty of mountains,
+                forests and amazing landscapes.</p>
+                <button>Explore More</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=500">
+                <h2>Adventure Trips</h2>
+                <p>Enjoy exciting adventures and
+                unforgettable travel experiences.</p>
+                <button>Explore More</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=500">
+                <h2>Dream Destinations</h2>
+                <p>Visit beautiful destinations and
+                create wonderful memories.</p>
+                <button>Explore More</button>
+            </div>
+
+        </div>
+
+        <h3>Your Journey Begins Here!</h3>
+        <p>Contact: exploreworld@gmail.com</p>
+
+    </div>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    padding: 40px 20px;
+}
+
+.brochure {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 25px;
+    text-align: center;
+    background: white;
+    border-radius: 20px;
+}
+
+h1 {
+    color: #ff6b35;
+    font-size: 38px;
+    letter-spacing: 3px;
+}
+
+.subtitle {
+    color: #555;
+    margin: 15px 0 35px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 280px;
+    background: #f4f4f4;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 5px 15px #0002;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h2 {
+    color: #243b55;
+    margin: 18px 0 10px;
+}
+
+.card p {
+    color: #555;
+    padding: 0 15px;
+    line-height: 1.5;
+}
+
+button {
+    margin-top: 18px;
+    padding: 10px 20px;
+    background: #ff6b35;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #243b55;
+}
+
+h3 {
+    margin-top: 35px;
+    color: #ff6b35;
+}
+
+.brochure > p:last-child {
+    margin-top: 15px;
+    color: #555;
+}
+</style>
+</body>
+</html>
